@@ -1,0 +1,86 @@
+:root {
+  --bg: #faf7f1;
+  --ink: #2b2620;
+  --muted: #8a7f70;
+  --line: #e4dccd;
+  --accent: #9a3b26;
+  --code-bg: #f0eadd;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1c1a17;
+    --ink: #ddd5c7;
+    --muted: #93897a;
+    --line: #37322b;
+    --accent: #d08a6a;
+    --code-bg: #2a2722;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Songti SC", "STSong", "Noto Serif SC", "SimSun", Georgia, serif;
+  font-size: 18px;
+  line-height: 1.9;
+  letter-spacing: 0.02em;
+}
+.wrap { max-width: 680px; margin: 0 auto; padding: 0 24px; }
+a { color: var(--ink); text-decoration: none; }
+a:hover { color: var(--accent); }
+
+header.site { padding: 72px 0 8px; text-align: center; }
+header.site .title { font-size: 40px; font-weight: 600; letter-spacing: 0.35em; margin-right: -0.35em; }
+header.site .subtitle { color: var(--muted); font-size: 15px; margin-top: 10px; letter-spacing: 0.2em; }
+nav.site { text-align: center; padding: 28px 0 40px; font-size: 15px; }
+nav.site a { margin: 0 14px; color: var(--muted); letter-spacing: 0.15em; }
+nav.site a:hover { color: var(--accent); }
+
+.post-list { list-style: none; margin: 0; padding: 0; }
+.post-list li { padding: 26px 0; border-bottom: 1px solid var(--line); }
+.post-list li:first-child { border-top: 1px solid var(--line); }
+.post-list .date { color: var(--muted); font-size: 14px; letter-spacing: 0.1em; }
+.post-list .ptitle { font-size: 23px; font-weight: 600; margin: 4px 0 6px; line-height: 1.5; }
+.post-list .summary { color: var(--muted); font-size: 16px; line-height: 1.8; }
+.year { color: var(--muted); font-size: 15px; letter-spacing: 0.3em; margin: 44px 0 4px; }
+
+article .ahead { text-align: center; padding: 24px 0 36px; }
+article h1 { font-size: 32px; line-height: 1.5; font-weight: 600; margin: 0 0 14px; }
+article .meta { color: var(--muted); font-size: 14px; letter-spacing: 0.1em; }
+article .content p { margin: 1.2em 0; text-align: justify; }
+article .content h2 { font-size: 24px; margin: 1.8em 0 0.8em; }
+article .content h3 { font-size: 20px; margin: 1.6em 0 0.7em; }
+article .content blockquote {
+  margin: 1.5em 0; padding: 4px 0 4px 20px;
+  border-left: 2px solid var(--accent); color: var(--muted);
+}
+article .content img { max-width: 100%; height: auto; display: block; margin: 1.5em auto; }
+article .content code {
+  font-family: "SF Mono", Consolas, monospace; font-size: 0.85em;
+  background: var(--code-bg); padding: 2px 6px; border-radius: 4px;
+}
+article .content pre {
+  background: var(--code-bg); padding: 18px 20px; overflow-x: auto;
+  border-radius: 6px; line-height: 1.6; font-size: 15px;
+}
+article .content pre code { background: none; padding: 0; }
+article .content hr { border: none; text-align: center; margin: 2.4em 0; }
+article .content hr::after { content: "· · ·"; color: var(--muted); letter-spacing: 0.6em; }
+article .content a { color: var(--accent); border-bottom: 1px solid var(--line); }
+.tags { margin-top: 48px; font-size: 14px; color: var(--muted); }
+.tags a { margin-right: 12px; color: var(--muted); }
+.pager { display: flex; justify-content: space-between; gap: 24px; margin: 56px 0 8px; padding-top: 28px; border-top: 1px solid var(--line); font-size: 15px; }
+.pager a { color: var(--muted); max-width: 48%; }
+.pager a:hover { color: var(--accent); }
+.pager .next { text-align: right; margin-left: auto; }
+
+footer.site { text-align: center; color: var(--muted); font-size: 13px; padding: 64px 0 48px; letter-spacing: 0.1em; line-height: 2; }
+.empty { text-align: center; color: var(--muted); padding: 60px 0; }
+@media (max-width: 600px) {
+  body { font-size: 17px; }
+  header.site { padding-top: 48px; }
+  header.site .title { font-size: 32px; }
+  article h1 { font-size: 27px; }
+}
