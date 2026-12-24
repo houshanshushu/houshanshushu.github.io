@@ -1,0 +1,33 @@
+baseURL: "https://houshanshushu.github.io/"
+title: "后山随笔"
+languageCode: "zh-cn"
+defaultContentLanguage: "zh"
+hasCJKLanguage: true
+enableRobotsTXT: true
+summaryLength: 60
+pagination:
+  pagerSize: 20
+
+params:
+  author: "后山叔叔"
+  description: "随便写写，练笔而已。"
+  subtitle: "随便写写，练笔而已"
+
+taxonomies:
+  tag: "tags"
+
+permalinks:
+  posts: "/:year/:month/:slug/"
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: false
+  highlight:
+    style: "github"
+    noClasses: true
+
+outputs:
+  home:
+    - HTML
+    - RSS
