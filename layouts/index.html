@@ -1,0 +1,16 @@
+{{ define "main" }}
+{{ $posts := where .Site.RegularPages "Section" "posts" }}
+{{ if $posts }}
+<ul class="post-list">
+  {{ range $posts }}
+  <li>
+    <div class="date">{{ .Date.Format "2006 年 1 月 2 日" }}</div>
+    <div class="ptitle"><a href="{{ .RelPermalink }}">{{ .Title }}</a></div>
+    <div class="summary">{{ .Summary | plainify | truncate 90 }}</div>
+  </li>
+  {{ end }}
+</ul>
+{{ else }}
+<div class="empty">还没有文章。</div>
+{{ end }}
+{{ end }}
