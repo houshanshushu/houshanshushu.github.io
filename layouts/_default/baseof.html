@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+<head>{{ partial "head.html" . }}</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <div class="title"><a href="{{ .Site.Home.RelPermalink }}">{{ .Site.Title }}</a></div>
+    <div class="subtitle">{{ .Site.Params.subtitle }}</div>
+  </header>
+  <nav class="site">
+    <a href="{{ .Site.Home.RelPermalink }}">随笔</a>
+    <a href="{{ "posts/" | relURL }}">归档</a>
+    <a href="{{ "tags/" | relURL }}">标签</a>
+    <a href="{{ "about/" | relURL }}">关于</a>
+  </nav>
+  <main>{{ block "main" . }}{{ end }}</main>
+  <footer class="site">
+    © {{ now.Year }} {{ .Site.Params.author }}<br>
+    写给自己看的，路过随意
+  </footer>
+</div>
+</body>
+</html>
