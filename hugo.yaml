@@ -10,8 +10,8 @@ pagination:
 
 params:
   author: "后山叔叔"
-  description: "随便写写，练笔而已。"
-  subtitle: "随便写写，练笔而已"
+  description: "随便写写，更新随缘。"
+  subtitle: "随便写写，更新随缘"
 
 taxonomies:
   tag: "tags"
