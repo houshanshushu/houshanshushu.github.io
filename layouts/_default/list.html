@@ -1,0 +1,16 @@
+{{ define "main" }}
+{{ if eq .Kind "term" }}
+<div class="year">标签 · {{ .Title }}</div>
+{{ end }}
+{{ range .Pages.GroupByDate "2006" }}
+<div class="year">{{ .Key }}</div>
+<ul class="post-list">
+  {{ range .Pages }}
+  <li>
+    <div class="date">{{ .Date.Format "1 月 2 日" }}</div>
+    <div class="ptitle"><a href="{{ .RelPermalink }}">{{ .Title }}</a></div>
+  </li>
+  {{ end }}
+</ul>
+{{ end }}
+{{ end }}
