@@ -1,0 +1,20 @@
+{{ define "main" }}
+<article>
+  <div class="ahead">
+    <h1>{{ .Title }}</h1>
+    {{ if eq .Section "posts" }}
+    <div class="meta">{{ .Date.Format "2006 年 1 月 2 日" }} · 约 {{ .WordCount }} 字</div>
+    {{ end }}
+  </div>
+  <div class="content">{{ .Content }}</div>
+  {{ with .Params.tags }}
+  <div class="tags">标签：{{ range . }}<a href="{{ printf "tags/%s/" (. | urlize) | relURL }}">{{ . }}</a>{{ end }}</div>
+  {{ end }}
+  {{ if eq .Section "posts" }}
+  <div class="pager">
+    {{ with .PrevInSection }}<a href="{{ .RelPermalink }}">← {{ .Title }}</a>{{ end }}
+    {{ with .NextInSection }}<a class="next" href="{{ .RelPermalink }}">{{ .Title }} →</a>{{ end }}
+  </div>
+  {{ end }}
+</article>
+{{ end }}
