@@ -1,0 +1,10 @@
+{{ define "main" }}
+<ul class="post-list">
+  {{ range .Data.Terms.Alphabetical }}
+  <li>
+    <div class="ptitle"><a href="{{ .Page.RelPermalink }}">{{ .Page.Title }}</a></div>
+    <div class="summary">{{ .Count }} 篇</div>
+  </li>
+  {{ end }}
+</ul>
+{{ end }}
