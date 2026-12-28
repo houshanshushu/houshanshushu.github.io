@@ -1,3 +1,33 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>后山随笔</title><link>https://19850725.xyz/</link><description>Recent content on 后山随笔</description><generator>Hugo</generator><language>zh-cn</language><lastBuildDate>Thu, 24 Dec 2026 13:00:00 +0800</lastBuildDate><atom:link href="https://19850725.xyz/index.xml" rel="self" type="application/rss+xml"/><item><title>开篇</title><link>https://19850725.xyz/2026/12/kaipian/</link><pubDate>Thu, 24 Dec 2026 13:00:00 +0800</pubDate><guid>https://19850725.xyz/2026/12/kaipian/</guid><description>&lt;p&gt;想了很久，还是给自己留一个写字的地方。&lt;/p&gt;
-&lt;p&gt;不追热点，不赶进度，更新大概会很慢。写下来的，无非是一些日常的观察、读过的书、想不通的问题。练笔而已，写给自己看的。&lt;/p&gt;</description></item><item><title>关于</title><link>https://19850725.xyz/about/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://19850725.xyz/about/</guid><description>&lt;p&gt;后山叔叔。&lt;/p&gt;
-&lt;p&gt;这里是随便写写的地方，更新随缘。&lt;/p&gt;</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>后山随笔</title>
+    <link>https://19850725.xyz/</link>
+    <description>Recent content on 后山随笔</description>
+    <generator>Hugo</generator>
+    <language>zh-cn</language>
+    <lastBuildDate>Mon, 28 Dec 2026 17:10:00 +0800</lastBuildDate>
+    <atom:link href="https://19850725.xyz/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>很希望这个世界上真的有鬼</title>
+      <link>https://19850725.xyz/2026/12/you-gui/</link>
+      <pubDate>Mon, 28 Dec 2026 17:10:00 +0800</pubDate>
+      <guid>https://19850725.xyz/2026/12/you-gui/</guid>
+      <description>&lt;p&gt;&lt;img src=&#34;https://19850725.xyz/images/ghost-travel.webp&#34; alt=&#34;山顶日落&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;很希望这个世界上真的有鬼。&lt;/p&gt;&#xA;&lt;p&gt;这样等我百年之后，就能轻盈地白嫖全世界的风景——不用买门票、不用订酒店、没有起早贪黑、舟车劳顿，能吹深海的风，能踏金顶的雪，追上每一场动人心魄的日落和星河。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>开篇</title>
+      <link>https://19850725.xyz/2026/12/kaipian/</link>
+      <pubDate>Thu, 24 Dec 2026 13:00:00 +0800</pubDate>
+      <guid>https://19850725.xyz/2026/12/kaipian/</guid>
+      <description>&lt;p&gt;想了很久，还是给自己留一个写字的地方。&lt;/p&gt;&#xA;&lt;p&gt;不追热点，不赶进度，更新大概会很慢。写下来的，无非是一些日常的观察、读过的书、想不通的问题。练笔而已，写给自己看的。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>关于</title>
+      <link>https://19850725.xyz/about/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://19850725.xyz/about/</guid>
+      <description>&lt;p&gt;后山叔叔。&lt;/p&gt;&#xA;&lt;p&gt;这里是随便写写的地方，更新随缘。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
