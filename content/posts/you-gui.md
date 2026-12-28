@@ -6,7 +6,7 @@ tags: ["随笔"]
 description: "丢掉了恐惧与羁绊的死亡，竟是如此浪漫。但转念一想……"
 ---
 
-![山顶日落](/images/ghost-travel.jpg)
+![山顶日落](/images/ghost-travel.jpg?v=2)
 
 很希望这个世界上真的有鬼。
 
